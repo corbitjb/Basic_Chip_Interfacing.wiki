@@ -5,7 +5,7 @@ Note: Any "large" resistors used in this project should range from 100 kOhms to 
 
 ### Schematic
 
-[schematic]
+![A Fritzing schematic of a circuit containing a DIY electrode](https://github.com/corbitjb/Basic_Chip_Interfacing/blob/main/DIY_electrode.jpg)
 
 ### Code
 The code I used for this project was derived from an example code included in the CapSense library.
