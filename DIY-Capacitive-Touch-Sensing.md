@@ -2,6 +2,7 @@
 
 This page outlines how to create a custom capacitive touch sensor using an Arduino and the CapSense library. The sensor itself can be anything from an apple to a piece of aluminum foil. This piece is known as the electrode. Other components that are needed are an LED, a current-limiting resistor for it, and a large resistor. 
 Note: Any "large" resistors used in this project should range from 100 kOhms to 10MOhms. Higher resistance results in a more sensitive sensor. 
+Here is a link to a Youtube video of the working circuit: [LINK](https://youtu.be/2esoQbcUesc)
 
 ### Schematic
 
