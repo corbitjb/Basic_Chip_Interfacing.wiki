@@ -4,7 +4,7 @@ Here is a link to a datasheet for the sensor I used: [LINK](https://datasheet.lc
 Note: No additional libraries need to be included in this project.  
 
 ### Schematic  
-LINK
+![A schematic using the ttp223b touch sensor](https://github.com/corbitjb/Basic_Chip_Interfacing/blob/main/ttp223b.jpg)
 
 ### Code  
-Here is a link to the code I used for this project: LINK
+Here is a link to the code I used for this project: [LINK](https://github.com/corbitjb/Basic_Chip_Interfacing/blob/main/ttp223b.ino)
