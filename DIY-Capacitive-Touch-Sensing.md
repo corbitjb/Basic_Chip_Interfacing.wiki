@@ -18,13 +18,13 @@ Note: The threshold to toggle the LED in my code works for a 10 MOhm resistor. I
 
 ### Benchmarks
 Below are some graphs that relate distance above sensor to sensor reading for different resistances. This experiment was conducted on the circuit above with resistances of 100 kilohms, 1 megaohm, and 10 megohms. The experiments were conducted using an upright ruler to measure distance, and an electrode that was made of an 8cm x 8cm piece of aluminum foil glued to a piece of cardboard for rigidity.  
-![Graph of 100 kilohm resistor reading vs distance]()  
-![Graph of 1 megohm resistor reading vs distance]()  
-![Graph of 10 megohm resistor reading vs distance]()  
+![Graph of 100 kilohm resistor reading vs distance](https://github.com/corbitjb/Basic_Chip_Interfacing/blob/main/r100k.jpg)  
+![Graph of 1 megohm resistor reading vs distance](https://github.com/corbitjb/Basic_Chip_Interfacing/blob/main/r1m.jpg)  
+![Graph of 10 megohm resistor reading vs distance](https://github.com/corbitjb/Basic_Chip_Interfacing/blob/main/r10m.jpg)  
 
 Here is an example of Arduino's serial plotter featuring two long presses on the electrode and a series of brief presses.  
-![Serial plotter graph 1: long presses and short presses]()  
+![Serial plotter graph 1: long presses and short presses](https://github.com/corbitjb/Basic_Chip_Interfacing/blob/main/Screenshot(40).png)  
 
 The next image shows the difference in presses when a 10nf capacitor was added to the system between the electrode and the Arduino's ground.  
-![Serial plotter graph 2: capacitor influence]()  
+![Serial plotter graph 2: capacitor influence](https://github.com/corbitjb/Basic_Chip_Interfacing/blob/main/capacitor_included.JPG)  
 One can see that the capacitor raises the value of the reading, and slightly stabilizes the reading. Overall, there is little effect. 
