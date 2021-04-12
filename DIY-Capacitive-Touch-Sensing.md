@@ -1,8 +1,9 @@
 # DIY Capacitive Touch Sensing
 
 This page outlines how to create a custom capacitive touch sensor using an Arduino and the CapSense library. The sensor itself can be anything from an apple to a piece of aluminum foil. This piece is known as the electrode. Other components that are needed are an LED, a current-limiting resistor for it, and a large resistor. 
-Note: Any "large" resistors used in this project should range from 100 kOhms to 10MOhms. Higher resistance results in a more sensitive sensor. 
-Here is a link to a Youtube video of the working circuit: [LINK](https://youtu.be/2esoQbcUesc)
+Note: Any "large" resistors used in this project should range from 100 kOhms to 10MOhms. Higher resistance results in a more sensitive sensor.  
+Here is a link to a Youtube video of the working circuit: [VIDEO](https://youtu.be/2esoQbcUesc)  
+Here is a link to a Youtube video of 4 electrodes working closely together to control some lights: [VIDEO](https://youtu.be/iPXyQo3x7Zc)
 
 ### Schematic
 
@@ -23,7 +24,7 @@ Below are some graphs that relate distance above sensor to sensor reading for di
 ![Graph of 10 megohm resistor reading vs distance](https://github.com/corbitjb/Basic_Chip_Interfacing/blob/main/r10m.jpg)  
 
 Here is an example of Arduino's serial plotter featuring two long presses on the electrode and a series of brief presses.  
-![Serial plotter graph 1: long presses and short presses](https://github.com/corbitjb/Basic_Chip_Interfacing/blob/main/Screenshot(40).png)  
+![Serial plotter graph 1: long presses and short presses](https://github.com/corbitjb/Basic_Chip_Interfacing/blob/main/Screenshot%20(40).png)  
 
 The next image shows the difference in presses when a 10nf capacitor was added to the system between the electrode and the Arduino's ground.  
 ![Serial plotter graph 2: capacitor influence](https://github.com/corbitjb/Basic_Chip_Interfacing/blob/main/capacitor_included.JPG)  
